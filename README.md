@@ -5,6 +5,7 @@
 - **Group:** COMFCI-25
 - **Project Title:** YSL Beauty – Online Shopping Cart System
 - **Language:** Java
+- **Presentation: https://canva.link/xkq8p041gukhupl
 
 ---
 
