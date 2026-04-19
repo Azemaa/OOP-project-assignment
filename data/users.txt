@@ -1,0 +1,4 @@
+U000|Admin|admin@shop.com|admin123|ADMIN
+U002|Azema|azema@gmail.com|azema123|USER
+U003|akinai|akinai@gmail.com|akinai123|USER
+U004|aisulu|aisulu@gmail.com|aisulu123|USER

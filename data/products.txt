@@ -1,0 +1,17 @@
+PHYSICAL|1|YSL Lovenude Lip Blusher Soft Blurring Lip Color|43,00|50|0,05|Lip
+PHYSICAL|2|YSL Lovenude Kiss Shaper Sculpting Lip Liner|29,00|75|0,02|Lip
+PHYSICAL|3|Make Me Blush 24H Buildable Blurring Powder Blush|46,00|30|0,08|Face
+PHYSICAL|4|Candy Glaze Lip Gloss Stick|43,00|60|0,03|Lip
+PHYSICAL|5|Rouge Pur Couture Satin Lipstick|43,00|80|0,04|Lip
+PHYSICAL|6|All Hours Foundation SPF 39|52,00|40|0,12|Face
+PHYSICAL|7|Touche Eclat All-Over Brightening Pen|45,00|55|0,06|Face
+PHYSICAL|8|Lash Clash Extreme Volume Mascara|38,00|65|0,07|Eye
+PHYSICAL|9|Couture Colour Clutch Eye Palette|72,00|20|0,15|Eye
+PHYSICAL|10|Tatouage Couture Velvet Cream Lip Stain|38,00|45|0,04|Lip
+PHYSICAL|11|Pure Shots Night Reboot Serum|105,00|25|0,10|Skincare
+PHYSICAL|12|Or Rouge Anti-Aging Face Oil|295,00|10|0,09|Skincare
+PHYSICAL|13|Black Opium Eau de Parfum 50ml|130,00|35|0,25|Fragrance
+PHYSICAL|14|Libre Eau de Parfum 50ml|136,00|30|0,24|Fragrance
+PHYSICAL|15|Mon Paris Eau de Toilette 50ml|98,00|40|0,22|Fragrance
+DIGITAL|16|YSL Beauty Virtual Try-On License|9,99|999|https://yslbeauty.com/virtual-tryon|12,50
+DIGITAL|17|YSL Makeup Artist Masterclass|49,99|999|https://yslbeauty.com/masterclass|2400,00
